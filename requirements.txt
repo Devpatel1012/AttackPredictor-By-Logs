@@ -1,0 +1,8 @@
+# requirements.txt
+
+Flask
+pandas
+scipy
+user-agents
+numpy
+scikit-learn==1.6.1

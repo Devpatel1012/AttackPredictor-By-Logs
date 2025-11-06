@@ -1,0 +1,150 @@
+/* static/style.css */
+
+/* --- General Body & Font Styles --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* --- Main Content Container --- */
+.container {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+p {
+    color: #555;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* --- Form & Input Styling --- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Custom File Input */
+input[type="file"] {
+    color: #777;
+}
+
+input[type="file"]::file-selector-button {
+    font-weight: bold;
+    color: #0d6efd;
+    background-color: #e9ecef;
+    padding: 10px 18px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+input[type="file"]::file-selector-button:hover {
+    background-color: #dde2e6;
+}
+
+/* Custom Submit Button */
+input[type="submit"] {
+    background: linear-gradient(90deg, #0d6efd, #0558d1);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.4);
+}
+
+/* --- Results List Styling --- */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 1.5rem;
+    text-align: left;
+}
+
+li {
+    background-color: #f8f9fa;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    border-left: 5px solid #0d6efd;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+li:hover {
+    background-color: #e9ecef;
+}
+/* static/style.css (add this to the end) */
+
+/* --- Table Styling for Results Page --- */
+.table-wrapper {
+    overflow-x: auto; /* Adds scrollbars if table is too wide */
+    margin-top: 2rem;
+}
+
+.styled-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.9em;
+    min-width: 400px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    text-align: left;
+}
+
+.styled-table thead tr {
+    background-color: #0d6efd;
+    color: #ffffff;
+    text-align: left;
+}
+
+.styled-table th,
+.styled-table td {
+    padding: 12px 15px;
+}
+
+.styled-table tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+.styled-table tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+.styled-table tbody tr:last-of-type {
+    border-bottom: 2px solid #0d6efd;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #cce5ff;
+    color: #004085;
+}
